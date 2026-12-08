@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T01:35:46.968Z",
+  "generatedAt": "2026-12-08T23:18:57.233Z",
   "quotes": {
     "PETR4": {
-      "price": 42.18,
-      "priceAsOf": "2026-12-07T21:05:52.000Z",
+      "price": 40.59,
+      "priceAsOf": "2026-12-08T21:04:00.000Z",
       "pl": 3.87,
       "pvp": 1.08,
       "dy": 8.6,
@@ -11,12 +11,12 @@
       "margemLiquida": 23.8,
       "min52": 28.12,
       "max52": 59.68,
-      "fundamentalsAsOf": "2026-12-08T01:35:31.367Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:42.433Z",
       "stale": false
     },
     "VALE3": {
-      "price": 58.31,
-      "priceAsOf": "2026-12-07T21:05:45.000Z",
+      "price": 58.6,
+      "priceAsOf": "2026-12-08T21:05:47.000Z",
       "pl": 118.3,
       "pvp": 1.33,
       "dy": 9.6,
@@ -24,12 +24,12 @@
       "margemLiquida": 0.3,
       "min52": 55.19,
       "max52": 87.97,
-      "fundamentalsAsOf": "2026-12-08T01:35:32.445Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:43.443Z",
       "stale": false
     },
     "ITUB4": {
-      "price": 39.79,
-      "priceAsOf": "2026-12-07T21:05:52.000Z",
+      "price": 39.14,
+      "priceAsOf": "2026-12-08T21:05:49.000Z",
       "pl": 9.38,
       "pvp": 2,
       "dy": 7.8,
@@ -37,12 +37,12 @@
       "margemLiquida": 0,
       "min52": 37.3,
       "max52": 50.47,
-      "fundamentalsAsOf": "2026-12-08T01:35:33.524Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:44.444Z",
       "stale": false
     },
     "WEGE3": {
-      "price": 49.1,
-      "priceAsOf": "2026-12-07T21:04:00.000Z",
+      "price": 49.23,
+      "priceAsOf": "2026-12-08T21:05:31.000Z",
       "pl": 32.88,
       "pvp": 10.33,
       "dy": 3.2,
@@ -50,12 +50,12 @@
       "margemLiquida": 16.4,
       "min52": 41.63,
       "max52": 53.74,
-      "fundamentalsAsOf": "2026-12-08T01:35:34.591Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:45.446Z",
       "stale": false
     },
     "BOVA11": {
-      "price": 166.36,
-      "priceAsOf": "2026-12-07T21:18:57.000Z",
+      "price": 165.1,
+      "priceAsOf": "2026-12-08T21:18:52.000Z",
       "pl": null,
       "pvp": null,
       "dy": null,
@@ -67,8 +67,8 @@
       "stale": false
     },
     "BBAS3": {
-      "price": 15.04,
-      "priceAsOf": "2026-12-07T21:08:22.000Z",
+      "price": 16.16,
+      "priceAsOf": "2026-12-08T21:05:40.000Z",
       "pl": 6.81,
       "pvp": 0.48,
       "dy": 3.8,
@@ -76,12 +76,12 @@
       "margemLiquida": 0,
       "min52": 14.12,
       "max52": 27.21,
-      "fundamentalsAsOf": "2026-12-08T01:35:36.538Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:47.298Z",
       "stale": false
     },
     "BBDC4": {
-      "price": 14.05,
-      "priceAsOf": "2026-12-07T21:05:54.000Z",
+      "price": 14,
+      "priceAsOf": "2026-12-08T21:05:34.000Z",
       "pl": 6.13,
       "pvp": 0.83,
       "dy": 10.9,
@@ -89,12 +89,12 @@
       "margemLiquida": 0,
       "min52": 13.55,
       "max52": 22.44,
-      "fundamentalsAsOf": "2026-12-08T01:35:37.606Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:48.296Z",
       "stale": false
     },
     "B3SA3": {
-      "price": 15.57,
-      "priceAsOf": "2026-12-07T21:04:00.000Z",
+      "price": 15.25,
+      "priceAsOf": "2026-12-08T21:04:00.000Z",
       "pl": 13.76,
       "pvp": 4.16,
       "dy": 5.9,
@@ -102,12 +102,12 @@
       "margemLiquida": 46.4,
       "min52": 12.6,
       "max52": 23.71,
-      "fundamentalsAsOf": "2026-12-08T01:35:38.688Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:49.294Z",
       "stale": false
     },
     "ABEV3": {
-      "price": 16.24,
-      "priceAsOf": "2026-12-07T21:04:00.000Z",
+      "price": 16.22,
+      "priceAsOf": "2026-12-08T21:05:41.000Z",
       "pl": 15.97,
       "pvp": 2.77,
       "dy": 5.3,
@@ -115,12 +115,12 @@
       "margemLiquida": 18.3,
       "min52": 12.85,
       "max52": 16.9,
-      "fundamentalsAsOf": "2026-12-08T01:35:39.774Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:50.318Z",
       "stale": false
     },
     "ITSA4": {
-      "price": 13.11,
-      "priceAsOf": "2026-12-07T21:05:57.000Z",
+      "price": 12.95,
+      "priceAsOf": "2026-12-08T21:05:41.000Z",
       "pl": 7.77,
       "pvp": 1.5,
       "dy": 8.6,
@@ -128,12 +128,12 @@
       "margemLiquida": 217.5,
       "min52": 11.06,
       "max52": 16.52,
-      "fundamentalsAsOf": "2026-12-08T01:35:40.850Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:51.356Z",
       "stale": false
     },
     "MGLU3": {
-      "price": 8.67,
-      "priceAsOf": "2026-12-07T21:05:47.000Z",
+      "price": 8.75,
+      "priceAsOf": "2026-12-08T21:05:32.000Z",
       "pl": -992.69,
       "pvp": 0.6,
       "dy": 0.9,
@@ -141,12 +141,12 @@
       "margemLiquida": 0,
       "min52": 3.88,
       "max52": 13.58,
-      "fundamentalsAsOf": "2026-12-08T01:35:41.911Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:52.363Z",
       "stale": false
     },
     "ALOS3": {
-      "price": 27.81,
-      "priceAsOf": "2026-12-07T21:05:42.000Z",
+      "price": 27.52,
+      "priceAsOf": "2026-12-08T21:04:00.000Z",
       "pl": 12.75,
       "pvp": 1.1,
       "dy": 12.6,
@@ -154,12 +154,12 @@
       "margemLiquida": 40.7,
       "min52": 23.23,
       "max52": 35.13,
-      "fundamentalsAsOf": "2026-12-08T01:35:42.971Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:53.363Z",
       "stale": false
     },
     "SBSP3": {
-      "price": 28.7,
-      "priceAsOf": "2026-12-07T21:05:41.000Z",
+      "price": 28.05,
+      "priceAsOf": "2026-12-08T21:04:00.000Z",
       "pl": 13.96,
       "pvp": 2.17,
       "dy": 5,
@@ -167,12 +167,12 @@
       "margemLiquida": 17.5,
       "min52": 22.78,
       "max52": 34.41,
-      "fundamentalsAsOf": "2026-12-08T01:35:44.034Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:54.427Z",
       "stale": false
     },
     "VIVT3": {
-      "price": 34.84,
-      "priceAsOf": "2026-12-07T21:04:00.000Z",
+      "price": 34.57,
+      "priceAsOf": "2026-12-08T21:05:52.000Z",
       "pl": 15.68,
       "pvp": 1.68,
       "dy": 7.1,
@@ -180,12 +180,12 @@
       "margemLiquida": 11.4,
       "min52": 28.96,
       "max52": 40.6,
-      "fundamentalsAsOf": "2026-12-08T01:35:45.092Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:55.418Z",
       "stale": false
     },
     "SUZB3": {
-      "price": 52.34,
-      "priceAsOf": "2026-12-07T21:04:00.000Z",
+      "price": 51.95,
+      "priceAsOf": "2026-12-08T21:05:53.000Z",
       "pl": 7.95,
       "pvp": 1.28,
       "dy": 0,
@@ -193,7 +193,7 @@
       "margemLiquida": 15.9,
       "min52": 39.68,
       "max52": 58.98,
-      "fundamentalsAsOf": "2026-12-08T01:35:46.168Z",
+      "fundamentalsAsOf": "2026-12-08T23:18:56.433Z",
       "stale": false
     }
   }
