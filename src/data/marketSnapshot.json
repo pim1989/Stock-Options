@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:30:44.973Z",
+  "generatedAt": "2026-12-26T17:30:06.233Z",
   "quotes": {
     "PETR4": {
       "price": 41.04,
@@ -11,7 +11,7 @@
       "margemLiquida": 23.8,
       "min52": 26.63,
       "max52": 56.51,
-      "fundamentalsAsOf": "2026-12-25T18:30:29.257Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:50.649Z",
       "stale": false
     },
     "VALE3": {
@@ -24,7 +24,7 @@
       "margemLiquida": 0.3,
       "min52": 54.59,
       "max52": 87.97,
-      "fundamentalsAsOf": "2026-12-25T18:30:30.389Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:51.700Z",
       "stale": false
     },
     "ITUB4": {
@@ -37,7 +37,7 @@
       "margemLiquida": 0,
       "min52": 37.51,
       "max52": 50.47,
-      "fundamentalsAsOf": "2026-12-25T18:30:31.464Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:52.784Z",
       "stale": false
     },
     "WEGE3": {
@@ -50,7 +50,7 @@
       "margemLiquida": 16.4,
       "min52": 41.57,
       "max52": 53.66,
-      "fundamentalsAsOf": "2026-12-25T18:30:32.539Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:53.826Z",
       "stale": false
     },
     "BOVA11": {
@@ -76,7 +76,7 @@
       "margemLiquida": 0,
       "min52": 14.12,
       "max52": 27.21,
-      "fundamentalsAsOf": "2026-12-25T18:30:34.460Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:55.735Z",
       "stale": false
     },
     "BBDC4": {
@@ -89,7 +89,7 @@
       "margemLiquida": 0,
       "min52": 13.49,
       "max52": 22.44,
-      "fundamentalsAsOf": "2026-12-25T18:30:35.526Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:56.778Z",
       "stale": false
     },
     "B3SA3": {
@@ -102,7 +102,7 @@
       "margemLiquida": 46.4,
       "min52": 13.06,
       "max52": 23.71,
-      "fundamentalsAsOf": "2026-12-25T18:30:36.608Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:57.821Z",
       "stale": false
     },
     "ABEV3": {
@@ -115,7 +115,7 @@
       "margemLiquida": 18.3,
       "min52": 13.23,
       "max52": 16.48,
-      "fundamentalsAsOf": "2026-12-25T18:30:37.685Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:58.883Z",
       "stale": false
     },
     "ITSA4": {
@@ -128,7 +128,7 @@
       "margemLiquida": 217.5,
       "min52": 11.34,
       "max52": 16.52,
-      "fundamentalsAsOf": "2026-12-25T18:30:38.757Z",
+      "fundamentalsAsOf": "2026-12-26T17:29:59.940Z",
       "stale": false
     },
     "MGLU3": {
@@ -141,7 +141,7 @@
       "margemLiquida": 0,
       "min52": 3.88,
       "max52": 13.58,
-      "fundamentalsAsOf": "2026-12-25T18:30:39.819Z",
+      "fundamentalsAsOf": "2026-12-26T17:30:01.017Z",
       "stale": false
     },
     "ALOS3": {
@@ -154,7 +154,7 @@
       "margemLiquida": 40.7,
       "min52": 22.99,
       "max52": 34.75,
-      "fundamentalsAsOf": "2026-12-25T18:30:40.888Z",
+      "fundamentalsAsOf": "2026-12-26T17:30:02.136Z",
       "stale": false
     },
     "SBSP3": {
@@ -167,7 +167,7 @@
       "margemLiquida": 17.5,
       "min52": 22.78,
       "max52": 34.41,
-      "fundamentalsAsOf": "2026-12-25T18:30:41.950Z",
+      "fundamentalsAsOf": "2026-12-26T17:30:03.250Z",
       "stale": false
     },
     "VIVT3": {
@@ -180,7 +180,7 @@
       "margemLiquida": 11.4,
       "min52": 28.96,
       "max52": 40.6,
-      "fundamentalsAsOf": "2026-12-25T18:30:43.106Z",
+      "fundamentalsAsOf": "2026-12-26T17:30:04.361Z",
       "stale": false
     },
     "SUZB3": {
@@ -193,7 +193,7 @@
       "margemLiquida": 15.9,
       "min52": 39.1,
       "max52": 58.12,
-      "fundamentalsAsOf": "2026-12-25T18:30:44.172Z",
+      "fundamentalsAsOf": "2026-12-26T17:30:05.431Z",
       "stale": false
     }
   }
